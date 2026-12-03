@@ -1,0 +1,9 @@
+{
+  "capabilities": ["chat", "coding"],
+  "expected_input_tokens": 1200,
+  "expected_output_tokens": 500,
+  "max_estimated_cost_usd": 0.01,
+  "max_latency_ms": 1500,
+  "weights": {"cost": 0.5, "latency": 0.3, "quality": 0.2},
+  "prefer_local": false
+}

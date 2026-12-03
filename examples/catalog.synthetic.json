@@ -1,0 +1,8 @@
+{
+  "notice": "Synthetic demonstration values only. Replace with source-linked prices and measurements from your own approved provider accounts.",
+  "models": [
+    {"id": "local-demo", "capabilities": ["chat", "coding"], "context_tokens": 32000, "input_usd_per_million": 0, "output_usd_per_million": 0, "latency_ms": 950, "quality_score": 72, "local": true, "status": "available"},
+    {"id": "cloud-demo", "capabilities": ["chat", "coding"], "context_tokens": 64000, "input_usd_per_million": 0.4, "output_usd_per_million": 1.2, "latency_ms": 450, "quality_score": 81, "local": false, "status": "available"},
+    {"id": "vision-demo", "capabilities": ["chat", "vision"], "context_tokens": 64000, "input_usd_per_million": 0.8, "output_usd_per_million": 2.0, "latency_ms": 600, "quality_score": 75, "local": false, "status": "available"}
+  ]
+}
